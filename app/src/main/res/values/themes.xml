@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <style name="Theme.Encontreinashopee" parent="android:Theme.Material.Light.NoActionBar" />
+    <!-- Tema base da janela; as cores da interface vêm do tema Compose (AchadinhosTheme). -->
+    <style name="Theme.Achadinhos" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+    </style>
+
+    <!-- Tela de abertura (Splash Screen API). -->
+    <style name="Theme.Achadinhos.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.Achadinhos</item>
+    </style>
 </resources>

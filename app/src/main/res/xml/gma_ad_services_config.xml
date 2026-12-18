@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Configuração da Privacy Sandbox (AdServices) usada pelo AdMob e pelo Firebase Analytics.
+  O manifesto aponta para este arquivo (tools:replace) para os dois SDKs não entrarem em conflito.
+-->
+<ad-services-config>
+    <attribution allowAllToAccess="true" />
+    <topics allowAllToAccess="true" />
+    <custom-audiences allowAllToAccess="true" />
+</ad-services-config>

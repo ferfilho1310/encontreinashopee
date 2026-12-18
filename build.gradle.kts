@@ -1,13 +1,9 @@
-buildscript {
-    dependencies {
-        classpath("com.android.tools.build:gradle:8.11.1")
-        classpath("com.google.gms:google-services:4.4.1")
-        classpath("com.google.firebase:firebase-crashlytics-gradle:3.0.2")
-    }
-}
-// Top-level build file where you can add configuration options common to all sub-projects/modules.
+// Arquivo de build raiz: só declara os plugins; cada módulo aplica os que usa.
 plugins {
-    id("com.android.application") version "8.11.1" apply false
-    id("org.jetbrains.kotlin.android") version "1.9.0" apply false
-    id("com.google.gms.google-services") version "4.4.2" apply false
+    alias(libs.plugins.android.application) apply false
+    alias(libs.plugins.kotlin.android) apply false
+    alias(libs.plugins.kotlin.compose) apply false
+    alias(libs.plugins.kotlin.serialization) apply false
+    alias(libs.plugins.google.services) apply false
+    alias(libs.plugins.firebase.crashlytics) apply false
 }

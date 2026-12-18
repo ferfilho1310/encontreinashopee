@@ -1,6 +1,47 @@
 <resources>
     <string name="app_name">Achadinhos Incríveis</string>
-    <string name="title_activity_onboarding_offers">Achadinhos</string>
-    <string name="default_notification_channel_id">br.com.encontreinashopee</string>
-    <string name="title_activity_produc_offer_detail">ProducOfferDetail</string>
+
+    <!-- Notificações -->
+    <string name="notification_channel_id">br.com.encontreinashopee</string>
+    <string name="notification_channel_name">Ofertas e cupons</string>
+    <string name="notification_channel_description">Avisos de novas ofertas e cupons de desconto</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Achados que valem a pena</string>
+    <string name="onboarding_subtitle">Ofertas e cupons da Shopee selecionados para você todos os dias.</string>
+    <string name="onboarding_cta">Ver ofertas</string>
+
+    <!-- Navegação -->
+    <string name="nav_offers">Ofertas</string>
+    <string name="nav_coupons">Cupons</string>
+
+    <!-- Ofertas -->
+    <string name="offers_subtitle">Ofertas selecionadas para você</string>
+    <string name="offers_search_hint">Buscar ofertas</string>
+    <string name="offers_clear_search">Limpar busca</string>
+    <string name="offers_cta">Ver na Shopee</string>
+    <string name="offers_follow_tiktok">Siga-nos no TikTok</string>
+    <string name="offers_empty_title">Nenhuma oferta por aqui</string>
+    <string name="offers_empty_message">Volte daqui a pouco: novas ofertas entram todos os dias.</string>
+    <string name="offers_search_empty_title">Nada encontrado</string>
+    <string name="offers_search_empty_message">Não achamos ofertas para \"%1$s\". Tente outra palavra.</string>
+
+    <!-- Cupons -->
+    <string name="coupons_title">Cupons de desconto</string>
+    <string name="coupons_subtitle">Copie o código e use na Shopee</string>
+    <string name="coupons_code_label">Código</string>
+    <string name="coupons_cta">Copiar e usar</string>
+    <string name="coupons_cta_link">Ver cupons</string>
+    <string name="coupons_copied">Cupom %1$s copiado</string>
+    <string name="coupons_empty_title">Nenhum cupom no momento</string>
+    <string name="coupons_empty_message">Em breve teremos cupons de desconto para você aproveitar ;)</string>
+
+    <!-- Estados comuns -->
+    <string name="error_network_title">Sem conexão</string>
+    <string name="error_network_message">Verifique sua internet e tente de novo.</string>
+    <string name="error_generic_title">Algo deu errado</string>
+    <string name="error_generic_message">Não conseguimos carregar agora. Tente de novo em instantes.</string>
+    <string name="ad_label">Publicidade</string>
+    <string name="action_retry">Tentar novamente</string>
+    <string name="error_open_link">Não foi possível abrir o link</string>
 </resources>
