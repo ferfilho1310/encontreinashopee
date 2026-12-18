@@ -13,3 +13,11 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Cache local do compilador Kotlin 2.x
+.kotlin/
+
+# Configurações pessoais do Android Studio
+/.idea/appInsightsSettings.xml
+/.idea/studiobot.xml
+/.idea/markdown.xml
