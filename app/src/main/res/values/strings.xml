@@ -10,10 +10,6 @@
     <string name="onboarding_title">Achados que valem a pena</string>
     <string name="onboarding_subtitle">Ofertas e cupons da Shopee selecionados para você todos os dias.</string>
     <string name="onboarding_cta">Ver ofertas</string>
-    <string name="onboarding_tag_off">% OFF</string>
-    <string name="onboarding_tag_coupon">Cupom</string>
-    <string name="onboarding_tag_offer">Oferta</string>
-    <string name="onboarding_tag_found">Achado!</string>
 
     <!-- Navegação -->
     <string name="nav_offers">Ofertas</string>
