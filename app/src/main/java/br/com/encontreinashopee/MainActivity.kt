@@ -2,6 +2,7 @@ package br.com.encontreinashopee
 
 import android.content.Intent
 import android.os.Bundle
+import android.view.animation.DecelerateInterpolator
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -17,7 +18,19 @@ class MainActivity : ComponentActivity() {
     private val preferences: AppPreferences by inject()
 
     override fun onCreate(savedInstanceState: Bundle?) {
-        installSplashScreen()
+        installSplashScreen().setOnExitAnimationListener { splash ->
+            // Saída da abertura: o detetive cresce um pouco enquanto a tela some.
+            splash.iconView.animate()
+                .scaleX(1.18f).scaleY(1.18f)
+                .setDuration(SPLASH_EXIT_MS)
+                .setInterpolator(DecelerateInterpolator())
+                .start()
+            splash.view.animate()
+                .alpha(0f)
+                .setDuration(SPLASH_EXIT_MS)
+                .withEndAction { splash.remove() }
+                .start()
+        }
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
 
@@ -48,5 +61,6 @@ class MainActivity : ComponentActivity() {
 
     companion object {
         const val EXTRA_OFFER_URL = "extra_offer_url"
+        private const val SPLASH_EXIT_MS = 320L
     }
 }

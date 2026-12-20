@@ -6,10 +6,14 @@
         <item name="android:windowBackground">@color/window_background</item>
     </style>
 
-    <!-- Tela de abertura (Splash Screen API). -->
+    <!--
+      Tela de abertura (Splash Screen API, com compatibilidade até o Android 7).
+      O ícone é desenhado em 288 dp com o detetive dentro do círculo seguro de 192 dp,
+      em todas as densidades (drawable-mdpi até drawable-xxxhdpi).
+    -->
     <style name="Theme.Achadinhos.Starting" parent="Theme.SplashScreen">
         <item name="windowSplashScreenBackground">@color/splash_background</item>
-        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_foreground</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_icon</item>
         <item name="postSplashScreenTheme">@style/Theme.Achadinhos</item>
     </style>
 </resources>
