@@ -4,6 +4,7 @@ import android.app.Application
 import br.com.encontreinashopee.di.appModules
 import br.com.encontreinashopee.messaging.NotificationChannels
 import com.google.android.gms.ads.MobileAds
+import com.google.firebase.messaging.FirebaseMessaging
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -27,6 +28,9 @@ class AchadinhosApplication : Application() {
         }
 
         NotificationChannels.create(this)
+
+        // Recebe o push automático de ofertas e cupons novos (enviado pela Action do repositório de dados).
+        FirebaseMessaging.getInstance().subscribeToTopic(NotificationChannels.TOPIC_NOVIDADES)
 
         // O SDK de anúncios recomenda iniciar fora da thread principal.
         appScope.launch { MobileAds.initialize(this@AchadinhosApplication) }

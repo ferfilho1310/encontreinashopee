@@ -80,6 +80,9 @@ class OffersMessagingService : FirebaseMessagingService() {
 
 object NotificationChannels {
 
+    /** Tópico do FCM com o aviso de ofertas e cupons novos. */
+    const val TOPIC_NOVIDADES = "novidades"
+
     /** Cria o canal de notificações uma vez, na abertura do app. */
     fun create(context: Context) {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) return
