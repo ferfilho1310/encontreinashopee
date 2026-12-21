@@ -52,15 +52,22 @@ class MainActivity : ComponentActivity() {
         handleNotificationLink(intent)
     }
 
-    /** Se a notificação trouxe um link de oferta, abre direto na Shopee. */
+    /**
+     * Se a notificação trouxe um link de oferta, abre direto na Shopee.
+     * Com o app aberto o link vem em [EXTRA_OFFER_URL]; com o app fechado o próprio
+     * Firebase mostra a notificação e entrega os dados do push como extras ("url").
+     */
     private fun handleNotificationLink(intent: Intent?) {
-        val url = intent?.getStringExtra(EXTRA_OFFER_URL) ?: return
-        intent.removeExtra(EXTRA_OFFER_URL)
-        openUrl(url)
+        intent ?: return
+        val key = listOf(EXTRA_OFFER_URL, EXTRA_PUSH_URL).firstOrNull { !intent.getStringExtra(it).isNullOrBlank() } ?: return
+        val url = intent.getStringExtra(key) ?: return
+        intent.removeExtra(key)
+        if (url.startsWith("https://")) openUrl(url)
     }
 
     companion object {
         const val EXTRA_OFFER_URL = "extra_offer_url"
+        private const val EXTRA_PUSH_URL = "url"
         private const val SPLASH_EXIT_MS = 320L
     }
 }
