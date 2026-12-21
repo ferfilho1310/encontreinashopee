@@ -17,8 +17,8 @@ android {
         applicationId = "br.com.encontreinashopee"
         minSdk = 24
         targetSdk = 36
-        versionCode = 26
-        versionName = "13.1"
+        versionCode = 27
+        versionName = "13.2"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables.useSupportLibrary = true
